@@ -10,7 +10,7 @@ This is a Quiz Application developed using HTML and CSS. The project provides a 
 ## Technologies Used
 - HTML5
 - CSS3
-
+- Java Script
 ## Features
 - Responsive Design
 - Attractive User Interface
